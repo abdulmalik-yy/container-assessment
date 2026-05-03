@@ -18,4 +18,4 @@ This project demonstrates containerization and Kubernetes deployment of a Golang
 
 ### Build Image
 ```bash
-./scripts/docker-build.sh
+./scripts/docker-build.sh# container-assessment
